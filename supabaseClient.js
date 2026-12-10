@@ -1,11 +1,9 @@
-
-import { createClient } from "sb_publishable_zBlC0lvgPWY-tiBxYYdz4g_cjmkYhRl";
+import { createClient } from "@supabase/supabase-js";
 
 const supabaseUrl =
   "https://kzydvldercvrigxdzrpo.supabase.co";
 
-// Use the matching publishable key from THIS Supabase project.
-const supabaseAnonKey = "YOUR_MATCHING_SUPABASE_PUBLISHABLE_KEY";
+const supabaseAnonKey = "PASTE_THE_KEY_YOU_JUST_SHARED_HERE";
 
 export const supabase = createClient(
   supabaseUrl,
