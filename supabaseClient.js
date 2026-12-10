@@ -1,5 +1,5 @@
 
-import { createClient } from "@supabase/supabase-js";
+import { createClient } from "sb_publishable_zBlC0lvgPWY-tiBxYYdz4g_cjmkYhRl";
 
 const supabaseUrl =
   "https://kzydvldercvrigxdzrpo.supabase.co";
